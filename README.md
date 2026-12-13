@@ -98,3 +98,29 @@ git push -u origin main
 3. เลือก Repository `mesurv-platform` จาก GitHub ของคุณ
 4. Vercel จะตรวจจับการตั้งค่า `vite.config.ts` และ `vercel.json` โดยอัตโนมัติ (Framework: Vite)
 5. คลิก **"Deploy"** ระบบจะ Build และให้ URL ใช้งานจริงออนไลน์ได้ทันที (รองรับ HTTPS และโดเมนส่วนตัว)
+
+
+---
+
+## Quick Start
+
+```bash
+npm install
+npm run dev
+npm test
+```
+
+## Project Structure
+
+```text
+mesurvey-website/
+├── docs/      # Design, product, and test infrastructure docs
+├── public/    # Static assets
+├── scripts/   # Build and utility scripts
+├── src/       # Vite + TypeScript application source
+└── tests/     # Vitest unit tests
+```
+
+## License
+
+MIT License — see [LICENSE](LICENSE).

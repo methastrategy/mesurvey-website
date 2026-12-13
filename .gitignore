@@ -26,3 +26,9 @@ dist-ssr
 desktop.ini
 .agents/
 .freebuff/
+
+# Local scratch & OS artifacts
+.backup-*/
+.impeccable/
+playwright-report/
+test-results/
